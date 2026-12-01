@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>แบบฟอร์มสมัครสอบ - ตัวอย่าง</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- แถบหัวด้านบน -->
+  <header class="top-banner">
+    <div class="banner-inner">
+      <div class="logo-circle">ตร.</div>
+      <div>
+        <div class="banner-title">กองการสอบ Admission Division</div>
+        <div class="banner-subtitle">กองบัญชาการศึกษา</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- กล่องหัวข้อประกาศ -->
+    <section class="card notice-box">
+      <p>
+        รับสมัครข้าราชการตำรวจชั้นประทวนผู้มีวุฒิปริญญาตรีนิติศาสตรบัณฑิตเข้ารับการฝึกอบรมเพื่อแต่งตั้งเลื่อนชั้นเป็นข้าราชการตำรวจชั้นสัญญาบัตร พ.ศ. 2567 (กลุ่มสายงานป้องกันปราบปราม สายงานป้องกันปราบปรามอาชญากรรม)
+      </p>
+    </section>
+
+    <!-- หมวดที่ 1: สายที่สมัครสอบ -->
+    <section class="card">
+      <div class="section-header">สายที่สมัครสอบ</div>
+      <div class="section-body grid-2">
+        <div class="field">
+          <label>หน่วยที่รับสมัคร :</label>
+          <input type="text" value="กองบัญชาการศึกษา" readonly />
+        </div>
+        <div class="field">
+          <label>สายสอบ :</label>
+          <input type="text" value="กฝ.2" readonly />
+        </div>
+      </div>
+    </section>
+
+    <!-- หมวดที่ 2: ข้อมูลส่วนบุคคล -->
+    <section class="card">
+      <div class="section-header">ข้อมูลส่วนบุคคล</div>
+      <div class="section-body grid-3">
+        <div class="field">
+          <label>คำนำหน้า :</label>
+          <input type="text" value="ด.ต." readonly />
+        </div>
+        <div class="field">
+          <label>ชื่อ :</label>
+          <input type="text" value="เทส" readonly />
+        </div>
+        <div class="field">
+          <label>นามสกุล :</label>
+          <input type="text" value="ระบบ" readonly />
+        </div>
+        <div class="field">
+          <label>เพศ :</label>
+          <input type="text" value="ชาย" readonly />
+        </div>
+        <div class="field">
+          <label>สัญชาติ :</label>
+          <input type="text" value="ไทย" readonly />
+        </div>
+        <div class="field">
+          <label>เชื้อชาติ :</label>
+          <input type="text" value="ไทย" readonly />
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+
+ {
+  box-sizing: border-box;
+  font-family: "Sarabun", "Noto Sans Thai", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f2f4f7;
+  color: #333;
+}
+
+.top-banner {
+  background-color: #1f78b4;
+  color: #fff;
+  padding: 14px 24px;
+}
+
+.banner-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo-circle {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: #d4af37;
+  color: #1b2a4a;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.banner-subtitle {
+  font-size: 15px;
+  opacity: 0.95;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.notice-box {
+  padding: 20px 24px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.section-header {
+  background-color: #1f83c4;
+  color: #fff;
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.section-body {
+  padding: 20px 18px;
+  display: grid;
+  gap: 18px 24px;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 14px;
+  color: #555;
+}
+
+.field input {
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  background-color: #ebebeb;
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
